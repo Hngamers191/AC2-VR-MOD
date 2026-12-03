@@ -1,5 +1,10 @@
 # Development log
 
+## 3 December 2026 · Ezio in 3D
+
+- The Ivory homepage now renders a custom articulated Ezio in WebGL 2. He shifts his weight, looks down and checks each hidden blade in a 16-second loop.
+- The visor follows his hood. Pause motion and reduced motion stop the 3D animation. Browsers without WebGL 2 retain the illustrated scene.
+
 ## 3 December 2026 · Animus Ivory motion
 
 - Ezio wears an ivory Quest 3 visor under his hood. He shifts his weight and glances at his wrist as white lines travel across the skyline.

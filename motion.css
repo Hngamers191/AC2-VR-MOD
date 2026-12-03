@@ -30,3 +30,6 @@
 @keyframes glint{0%,40%,85%,100%{opacity:0;transform:scale(.25)}62%{opacity:.95;transform:scale(1)}}
 @media(max-width:780px){.motion-switch{left:auto;bottom:auto;top:12px;right:0;font-size:9px}.awake .light-field{height:350px;mask-image:linear-gradient(#000 70%,transparent)}.v1 .hero.awake .art{width:198px;height:335px}}
 @media(min-width:781px) and (max-width:1030px){.v1 .hero.awake .art,.v1 .hero.awake .dial{left:77%}.v1 .hero.awake .intro{padding-bottom:86px}}
+.art canvas{display:none}
+.art.volume canvas{display:block;position:absolute;inset:0;width:100%;height:100%}
+.art.volume svg>g.mantle,.art.volume svg>g.breath,.art.volume svg>g.mantle+g{display:none}

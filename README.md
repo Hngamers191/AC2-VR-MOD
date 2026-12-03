@@ -72,7 +72,7 @@ The illustrated guide leads into Camera, Movement and Display. Calibrate your he
 
 ## Changelog
 
-The [live changelog](https://hngamers191.github.io/AC2-VR-MOD/#changes) reads the latest entries from [CHANGELOG.md](CHANGELOG.md). The Animus Ivory homepage now shows Ezio wearing a Quest 3 visor, with a quiet idle animation and a pause control. The 3 December preview also adds Quest 3 diagrams, a four-tile gallery and [selected development code](examples/README.md).
+The [live changelog](https://hngamers191.github.io/AC2-VR-MOD/#changes) reads the latest entries from [CHANGELOG.md](CHANGELOG.md). The Animus Ivory homepage features a custom 3D Ezio wearing a Quest 3 visor. He checks each wrist in a 16-second loop. The page uses [Three.js](vendor/three.LICENSE) and keeps the illustrated scene as a fallback. The 3 December preview also adds Quest 3 diagrams, a four-tile gallery and [selected development code](examples/README.md).
 
 ## Project notes
 
