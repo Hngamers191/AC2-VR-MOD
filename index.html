@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Assassin’s Creed II VR · H_ngamers</title><meta name="description" content="Explore Renaissance Italy through Ezio’s eyes. An unofficial OpenXR VR port for Assassin’s Creed II on PC, by H_ngamers."><link rel="stylesheet" href="style.css"></head>
+<body><script>const theme=Number(new URLSearchParams(location.search).get('view'));document.body.className='v'+([1,2,3,4].includes(theme)?theme:1)</script>
+<header><div class="wrap"><a class="brand" href="#top"><img src="assets/wordmark.png" alt="Assassin’s Creed II"><b>VR</b></a>
+<nav><a href="#memories">Showcase</a><a href="#codex">The Codex</a><a href="#controls">Controls</a><a href="https://github.com/Hngamers191/AC2-VR-MOD/tree/main/docs">Docs ↗</a></nav>
+<a class="github" href="https://github.com/Hngamers191/AC2-VR-MOD">GitHub ↗</a></div></header>
+<main id="top"><section class="hero"><div class="art"></div><div class="grid"></div><div class="wrap"><div class="intro">
+<div class="eyebrow"><i></i> Unofficial PC VR port &nbsp; / &nbsp; By H_ngamers</div>
+<h1>Assassin’s<br><span>Creed <em>II</em></span> <strong>VR</strong></h1>
+<p id="summary">See Renaissance Italy through Ezio’s eyes. Reach for a ledge, turn a page in Leonardo’s Codex, or pull back to follow Ezio across the rooftops.</p>
+<div class="actions"><a class="btn" href="#memories"><span>▶</span> Watch previews</a><a class="link" href="#release">Release status ↓</a></div>
+</div><div class="caption" id="caption"></div></div></section>
+<div class="band"><div class="wrap"><span>Native stereo <b>OpenXR</b></span><i></i><span>First &amp; third <b>person</b></span><i></i><span>Tracked <b>hands</b></span><i></i><span>In-world <b>Codex</b></span></div></div>
+<section class="wrap block" id="memories"><div class="eyebrow">01 &nbsp; / &nbsp; Memory archive</div><div class="row"><h2>Inside the Animus</h2><p>Four silent montages made from XR Sim stills. Select a memory to play it.</p></div><div class="clips" id="clips"></div></section>
+<section id="codex"><div class="wrap split"><figure><img id="plate" src="assets/ingame.webp" alt="The open Codex held in first person"><figcaption id="plateLabel">XR Sim capture · Tuscany</figcaption></figure><div><div class="eyebrow">02 &nbsp; / &nbsp; Settings &amp; equipment</div><h2 id="title">Leonardo’s Codex</h2><p id="detail"></p><div class="tabs"><button>In hand</button><button>Camera page</button><button>Weapon wheel</button></div></div></div></section>
+<section class="wrap block split" id="controls"><div><div class="eyebrow">03 &nbsp; / &nbsp; Touch controllers</div><h2>Take control</h2><p>Click the left stick to move between Ezio’s viewpoint and the follow camera. OpenXR renders the scene separately for each eye in both views. The monitor shows one eye.</p><a class="link" href="https://github.com/Hngamers191/AC2-VR-MOD/blob/main/docs/controls.md">Full control reference ↗</a></div>
+<div><div class="tabs mode"><button>First person</button><button>Third person</button></div><dl></dl></div></section>
+<section id="release"><div class="wrap split"><div><div class="eyebrow">04 &nbsp; / &nbsp; Release status</div><h2>In development</h2><p>No public build is available yet. The mod requires a separate PC copy of Assassin’s Creed II and a compatible 32-bit OpenXR runtime. First-person combat and climbing are still in testing.</p></div><div><a class="btn" href="https://github.com/Hngamers191/AC2-VR-MOD/releases">Check GitHub Releases ↗</a><br><a class="link" href="https://github.com/Hngamers191/AC2-VR-MOD/blob/main/docs/testing.md">Testing notes ↗</a></div></div></section>
+</main><footer class="wrap"><p>VR port by <b>H_ngamers</b> · Unofficial fan project. Assassin’s Creed II belongs to Ubisoft.</p><div class="variants">Designs <a href="?view=1">I</a><a href="?view=2">II</a><a href="?view=3">III</a><a href="?view=4">IV</a></div></footer>
+<dialog><div><b id="movieLabel"></b><button aria-label="Close video" id="close">✕</button></div><video controls playsinline preload="none"></video><p>XR Sim still montage · Silent · Development footage</p></dialog>
+<script src="site.js"></script></body></html>
