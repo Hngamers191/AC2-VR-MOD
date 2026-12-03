@@ -1,5 +1,10 @@
 # Development log
 
+## 3 December 2026 · Animus Ivory motion
+
+- Ezio wears an ivory Quest 3 visor under his hood. He shifts his weight and glances at his wrist as white lines travel across the skyline.
+- Use Pause motion to hold the scene still. The page starts paused when your device requests reduced motion.
+
 ## 3 December 2026 · Quest 3 field guide
 
 - Added illustrated Touch Plus maps for both perspectives and a spread for gestures, equipment and the Codex.
