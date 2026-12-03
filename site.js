@@ -5,7 +5,7 @@ if(variant===2)$('#summary').textContent='Look down from the rooftops, climb wit
 if(variant===3)$('#summary').textContent='Leonardo’s Codex is your settings menu. Turn its pages by hand, calibrate your height and step into Ezio’s world in first or third person.';
 if(variant===4)$('#summary').textContent='Bring the Animus into your headset. Follow Ezio through Renaissance Italy, then step into his place with tracked hands and a book of settings you can hold.';
 const clips=[['climb','Climbing','From the ladder to the rooftops'],['combat','Combat','Guard and contact tests'],['body','VR body','Tracked arms and hands'],['blade','Hidden blades','First-person wrist views']];
-const dialog=$('dialog'),video=$('video');
+const dialog=$('dialog'),video=$('dialog video');
 clips.forEach(([slug,name,description],i)=>{
  const b=document.createElement('button');b.className='card';b.setAttribute('aria-label','Play '+name+' montage');
  b.innerHTML='<div><img src="assets/'+slug+'.webp" alt=""><small>0'+(i+1)+'</small><span>▶</span></div><h3>'+name+'</h3><b class="description">'+description+'</b>';

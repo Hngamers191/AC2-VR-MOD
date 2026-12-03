@@ -1,5 +1,11 @@
 # Development log
 
+## 3 December 2026 · Ezio’s original outfit and idle motion
+
+- The homepage shows Ezio without the headset. His glove, harness and bracers now use the original leather and steel texture.
+- The loop combines upper-body movement from two AC2 standing idles with custom wrist checks and cloth motion. It pauses offscreen and has a still image for reduced motion and incompatible browsers.
+- Only the rendered animation and still are published. The extracted meshes, textures and motion tracks stay local.
+
 ## 3 December 2026 · Ezio in 3D
 
 - The Ivory homepage now renders a custom articulated Ezio in WebGL 2. He shifts his weight, looks down and checks each hidden blade in a 16-second loop.
