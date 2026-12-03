@@ -1,16 +1,10 @@
-# Updating the showcase
+# Maintaining the site
 
-The site is a static GitHub Pages project at the repository root. Open index.html locally to preview it. Use the four design links in the footer to compare variants. The default is the ivory Animus design. The site requires no build system.
+The static site lives at the repository root. Update [CHANGELOG.md](../CHANGELOG.md) on main for each change. Use a level-two heading with the date and title followed by plain Markdown bullets. The website reads the four latest entries on load and when the tab becomes visible. It falls back to a built-in entry and a link if GitHub is unreachable.
 
-## When a feature changes
+1. Identify the tested build and update [testing.md](testing.md). Distinguish simulation, headset feedback and pending checks.
+2. Update the [controls](controls.md), [technical notes](technical.md), [README](../README.md), and the relevant site text and quick-reference tables.
+3. Edit [bindings.json](../tools/bindings.json) for controller changes. With Node, sharp, Georgia and Segoe UI available, run `node tools/quest-guide.cjs`. Review both leaves of each image. Run `python tools/export_codex.py staging` with Pillow to create the three BMPs in a fresh directory. These pages require the expanded book order and texture table in the staged build.
+4. Test the desktop and mobile gallery, both sets of controls, Codex tabs, video playback, changelog and links. Publish a playable download only after the release has been verified.
 
-1. Record the affected build and observed result in [testing.md](testing.md). Distinguish simulation, wearer feedback and pending checks.
-2. Update [controls.md](controls.md), [technical.md](technical.md), the [README](../README.md) and [changelog](../CHANGELOG.md) where applicable. Keep the control tables in site.js consistent.
-3. Review the page at narrow and wide widths. Play each clip, switch the Codex and control tabs, and check the release links.
-4. When a playable build exists, link its verified release asset and document prerequisites, installation, rollback and known issues. Keep website source downloads separate from playable builds.
-
-## Media
-
-The four video files in assets are climb.mp4, combat.mp4, body.mp4 and blade.mp4. Each has a WebP poster of the same name. Replace them with approved continuous footage when available, updating the labels in index.html, README and the test notes. Keep personal data, save files and local paths out of the repository.
-
-The four themes share site.js and style.css. The hero styles use the ivory Animus grid, Venetian canal colors, Leonardo’s parchment and a dark Codex scene. The art comes from the project's settings concepts. The in-game images come from XR Sim.
+The clips use XR Sim stills. Replace each MP4 and matching WebP poster with approved continuous footage when available. Update the labels in the site and README at the same time. Never commit player saves or local session logs.

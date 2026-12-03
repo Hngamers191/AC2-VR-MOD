@@ -17,3 +17,13 @@ The footage on the site comes from multiple development sessions. The hero illus
 ## Reporting a problem
 
 Include the build name, runtime, headset, controller type, location, perspective, outfit, exact action and what happened. For a visual fault, identify the affected eye and whether it also appeared on the monitor. Remove personal information from shared logs and captures.
+
+## Quest 3 book preview
+
+The three 1440 × 880 spreads were rendered for the website and exported as RGB book textures. A separate Codex build compiled with the extended page order. In-headset legibility, page turns and calibration remain unverified for that build.
+
+## Shopkeeper exclusion
+
+Doctors, tailors and every other shop vendor must retain dialogue and trade. Physical contact, attacks, pushes, grabs and displacement must leave them unaffected. All non-vendor NPCs, including civilians, should retain their normal responses.
+
+The [offline rule](../examples/vendor_policy.cpp) passed 49 combinations of role and interaction. The current renderer identifies a touched surface but does not reliably associate it with a vendor role. No in-game protection is claimed. A live check must distinguish a shopkeeper from an adjacent civilian and verify trading before and after contact.

@@ -17,3 +17,9 @@ The native player mesh supplies clothing. The current preview favors hands and f
 ## Runtime and distribution
 
 Development targets a compatible 32-bit OpenXR runtime, tracked controllers and a licensed Steam PC copy. Runtime support varies. A public compatibility list, verified package, installation instructions and rollback steps are pending. This site contains no mod DLLs or game files.
+
+## Presentation and input
+
+The [frame submission excerpt](../examples/stereo_submission.cpp) shows the two projection views and the shared quad used when no stereo scene draws are available. The display pass uses local contrast sharpening with neighborhood bounds. The game mirror shows one view. These implementation details do not guarantee headset clarity or a particular frame rate.
+
+The [Codex](../examples/codex.cpp) is positioned relative to the tracked hands and rendered into each eye. The [climbing excerpt](../examples/climbing.cpp) turns tracked hand displacement into movement requests while AC II retains control of the hold and collision. Grip poses and optional hand joints depend on runtime support.

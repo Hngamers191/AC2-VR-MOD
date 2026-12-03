@@ -8,7 +8,7 @@ const clips=[['climb','Climbing','From the ladder to the rooftops'],['combat','C
 const dialog=$('dialog'),video=$('video');
 clips.forEach(([slug,name,description],i)=>{
  const b=document.createElement('button');b.className='card';b.setAttribute('aria-label','Play '+name+' montage');
- b.innerHTML='<div><img src="assets/'+slug+'.webp" alt=""><small>0'+(i+1)+'</small><span>▶</span></div><h3>'+name+'</h3>'+description;
+ b.innerHTML='<div><img src="assets/'+slug+'.webp" alt=""><small>0'+(i+1)+'</small><span>▶</span></div><h3>'+name+'</h3><b class="description">'+description+'</b>';
  b.onclick=()=>{ $('#movieLabel').textContent=name; video.src='assets/'+slug+'.mp4';dialog.showModal();video.play().catch(()=>{}); };$('#clips').append(b);
 });
 $('#close').onclick=()=>dialog.close();
