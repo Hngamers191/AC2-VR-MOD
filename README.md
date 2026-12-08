@@ -8,7 +8,18 @@
 
 [Visit the Animus](https://hngamers191.github.io/AC2-VR-MOD/) · [Controls](docs/controls.md) · [Testing notes](docs/testing.md) · [Changelog](CHANGELOG.md) · [Releases](https://github.com/Hngamers191/AC2-VR-MOD/releases)
 
-**In development.** This repository hosts the showcase and documentation. There is no public installer or playable release yet. GitHub’s Download ZIP contains the website files. You’ll need your own copy of Assassin’s Creed II on PC.
+## AC2 VR V.1 · Out now
+
+[Download the Windows mod ZIP](https://github.com/Hngamers191/AC2-VR-MOD/releases/download/v1/AC2.VR.V.1.zip) · [Installation and support](https://hngamers191.github.io/AC2-VR-MOD/#release) · [Standalone VR hub](https://github.com/Hngamers191/ACVR-HUB)
+
+Use the linked release asset. GitHub’s **Code → Download ZIP** contains the showcase files.
+
+1. Close the game and back up your saves. In Steam, open **Assassin’s Creed II → Manage → Browse local files**.
+2. Extract the **AC2 VR** folder beside **AssassinsCreedIIGame.exe**. Keep the folder name and move older versions aside.
+3. Wake the headset and start a compatible 32-bit OpenXR runtime. Double-click **RUN.bat** inside **AC2 VR** and leave it open.
+4. Load your save. Click the left stick for first person and the right stick for the Codex. Calibrate under **Camera → T-pose**.
+
+Requires the supported Steam PC executable. The launcher checks its version and leaves conflicting D3D9 mods untouched. Close the game normally before removing the AC2 VR folder.
 
 ## Step into Ezio’s Italy
 

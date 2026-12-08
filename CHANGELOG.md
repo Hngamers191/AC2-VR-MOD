@@ -1,5 +1,11 @@
 # Development log
 
+## 8 December 2026 · AC2 VR V.1 released
+
+- Download the Windows mod from the release section and launch it with RUN.bat.
+- First-person combat turns up to 18% faster at full stick deflection. Fine adjustments and third-person turns keep their original speed.
+- Updated near-eye clipping and joint alignment for separate NPC clothing and leg meshes. Headset feedback is welcome.
+
 ## 3 December 2026 · Ezio’s original outfit and idle motion
 
 - The homepage shows Ezio without the headset. His glove, harness and bracers now use the original leather and steel texture.
