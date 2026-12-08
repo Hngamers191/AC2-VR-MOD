@@ -66,7 +66,7 @@ Bring either controller to your chest and hold its trigger. Move either stick to
 
 <img src="assets/ingame.webp" width="460" alt="Ezio holding the open Camera spread in Tuscany">
 
-Click the right stick to summon a leather-bound settings book. Sweep the left hand across the cover. Hold the left trigger at a page edge and turn it across the spine. Release to finish the turn. Use the left stick to select and adjust settings.
+Click the right stick to summon a leather-bound settings book. If it appears closed, sweep left across the cover. Hold a free trigger at a page edge and turn it across the spine. Release to finish the turn. Use the left stick to select and adjust settings.
 
 The illustrated guide leads into Camera, Movement and Display. Calibrate your height from Camera, or choose to open the book in front of you from Display. Ezio’s portrait changes with story progress. The game keeps running while you read.
 
